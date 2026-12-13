@@ -4,7 +4,7 @@ Self-service exam date sheet system for a multi-branch virtual university.
 Admins manage branches, courses, students, course assignments and exam slots; students pick their exam
 branch once, choose a slot per course, save and print their date sheet, and raise change requests.
 
-> \*\*Live demo:\*\* https://examslot.vercel.app · \*\*Repository:\*\* https://github.com/ahmed-baber/examslot
+> \*\*Live demo:\*\* https://examslot.vercel.app · \*\*Repository:\*\* https://github.com/ahmed-baber/exam-slot
 >
 
 ## Status
